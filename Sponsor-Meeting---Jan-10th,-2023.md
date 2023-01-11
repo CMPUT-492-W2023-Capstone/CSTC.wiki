@@ -1,5 +1,15 @@
 # Meeting Summary
 
+## Performance
+
+- How accurate counter need to be, how much error (miss count, over count, etc.) can be tolerate 
+  - Number of vehicles
+  - Type of vehicles
+- Hard real time or soft real time
+- 
+
+---
+
 ## User Experience
 
 - Usable by someone who has little or no tech background
