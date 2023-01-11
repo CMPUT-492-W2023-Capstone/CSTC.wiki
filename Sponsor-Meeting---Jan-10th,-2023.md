@@ -6,7 +6,6 @@
   - Number of vehicles
   - Type of vehicles
 - Hard real time or soft real time
-- 
 
 ---
 
