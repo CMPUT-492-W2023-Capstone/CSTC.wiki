@@ -1,0 +1,10 @@
+- Task Finished:
+  - Found a working project suited for our needs that works with wired and wireless cameras
+- TO DO:
+  - Find a better camera with better frame rate (preferably 30fps)
+  - Determine which YOLO version (v 5/7/8)
+  - Determine best hardware for chosen YOLO version (order it)
+  - Add our software logic to track car and update database
+  - Add our software logic to ignore object that are not vehicles
+  - look into different types of databases for our use case
+  - create setup scripts for easier usability for clients
