@@ -2,8 +2,6 @@
 - Donated License for Data Visualization licenses (waiting for email response)
 - Questions for client
 - Went through code base
-
-
 - TO DO:
   - Preliminary Design Doc
   - Add our software logic in order to update to database
